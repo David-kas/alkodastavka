@@ -16,7 +16,7 @@ export default function middleware(request) {
 
   // Постоянный переезд на новый домен с сохранением URL.
   if (host === PRIMARY_HOST) {
-    const target = new URL('https://alkohouse.online');
+    const target = new URL('https://lovealko.online');
     target.pathname = url.pathname;
     target.search = url.search;
     return new Response(null, {
